@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">MustardChef&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 20361, Total Commits  : 13843, Total PRs: 83, Total Issues: 45, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 20363, Total Commits  : 12983, Total PRs: 83, Total Issues: 45, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 47.23277125430856;
+        stroke-dashoffset: 47.2350744639362;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >13.8k</text>
+      >13k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
